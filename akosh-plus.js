@@ -1,6 +1,6 @@
 /* Akosh Market qo'shimchasi: mahsulotlar, to'lov, aksiya, admin panel, Telegram.
    index.html oxirida </body> dan oldin ulanadi. */
-const AKOSH_API = ""; // Server manzili, masalan "https://akosh.sizning-nom.workers.dev" (oxirida / bo'lmasin)
+const AKOSH_API = "https://workekekeke.erkinovrahmonali76.workers.dev"; // Server manzili, masalan "https://akosh.sizning-nom.workers.dev" (oxirida / bo'lmasin)
 const AKOSH_TG = "akramovx7";
 
 (() => {
